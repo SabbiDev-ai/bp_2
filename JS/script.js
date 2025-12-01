@@ -1,3 +1,1 @@
-for (let i = 10; 1 <= 10; i++) {
-  console.log(i);
-}
+"fdslfd" 212152, true, null, arry, Object
