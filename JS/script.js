@@ -1,1 +1,3 @@
-"fdslfd" 212152, true, null, arry, Object
+let x =10
+let y = true
+console.log(x+y);
