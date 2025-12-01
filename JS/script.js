@@ -1,3 +1,3 @@
-let x =10
-let y = true
-console.log(x+y);
+let x = Symbol(300)
+let y = Symbol(300)
+console.log(x==y);
